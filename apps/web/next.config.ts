@@ -11,7 +11,8 @@ const securityHeaders = [
 
 const config: NextConfig = {
   poweredByHeader: false,
-  transpilePackages: ["@pancreas/shared"],
+  // client-s3 is bundled: left external, it is loaded through a symlink that Amplify does not deploy.
+  transpilePackages: ["@pancreas/shared", "@aws-sdk/client-s3"],
   turbopack: { root: path.join(__dirname, "../..") },
   outputFileTracingRoot: path.join(__dirname, "../.."),
   async headers() {
