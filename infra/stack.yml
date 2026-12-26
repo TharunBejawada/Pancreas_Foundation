@@ -65,7 +65,8 @@ Resources:
       EnableTokenRevocation: true
       AccessTokenValidity: 15
       IdTokenValidity: 15
-      RefreshTokenValidity: 12
+      # 30 days, for "Remember me". Without it the cookie ends with the browser session.
+      RefreshTokenValidity: 720
       TokenValidityUnits: { AccessToken: minutes, IdToken: minutes, RefreshToken: hours }
 
   SuperAdminGroup:

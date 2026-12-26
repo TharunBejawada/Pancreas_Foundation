@@ -10,7 +10,7 @@ export async function POST(request: Request) {
   const body = await readJson(request, newPasswordSchema);
   if ("error" in body) return body.error;
   try {
-    return await startSession(await setNewPassword(body.data.email, body.data.password, body.data.session));
+    return await startSession(await setNewPassword(body.data.email, body.data.password, body.data.session), body.data.remember);
   } catch (error) {
     return signInError(error);
   }

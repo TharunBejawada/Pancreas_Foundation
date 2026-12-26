@@ -12,7 +12,7 @@ export async function POST(request: Request) {
   try {
     const result = await signIn(body.data.email, body.data.password);
     if ("newPasswordSession" in result) return Response.json({ newPasswordSession: result.newPasswordSession });
-    return await startSession(result.tokens);
+    return await startSession(result.tokens, body.data.remember);
   } catch (error) {
     return signInError(error);
   }

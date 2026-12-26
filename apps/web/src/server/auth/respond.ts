@@ -1,19 +1,19 @@
 import "server-only";
 
 import { cookies } from "next/headers";
-import { cookieOptions, ID_COOKIE, ID_MAX_AGE, REFRESH_COOKIE, REFRESH_MAX_AGE } from "./cookies";
+import { cookieOptions, ID_COOKIE, ID_MAX_AGE, REFRESH_COOKIE, REMEMBER_MAX_AGE } from "./cookies";
 import { revoke, type Tokens } from "./signin";
 import { verifyIdToken } from "./verify";
 
 /** Stores the tokens for an admin, or refuses an account that has no admin role. */
-export async function startSession({ idToken, refreshToken }: Tokens) {
+export async function startSession({ idToken, refreshToken }: Tokens, remember: boolean) {
   if (!(await verifyIdToken(idToken))) {
     if (refreshToken) await revoke(refreshToken);
     return Response.json({ error: "This account does not have admin access." }, { status: 403 });
   }
   const store = await cookies();
   store.set(ID_COOKIE, idToken, cookieOptions(ID_MAX_AGE));
-  if (refreshToken) store.set(REFRESH_COOKIE, refreshToken, cookieOptions(REFRESH_MAX_AGE));
+  if (refreshToken) store.set(REFRESH_COOKIE, refreshToken, cookieOptions(remember ? REMEMBER_MAX_AGE : undefined));
   return Response.json({ ok: true });
 }
 
