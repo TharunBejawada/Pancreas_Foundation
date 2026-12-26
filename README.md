@@ -63,4 +63,5 @@ into the deployment bundle.
 
 - Replace placeholder names, phone number, address, stories and updates.
 - Write the privacy, consent and medical disclaimer pages: the forms collect personal data.
-- Add AWS WAF rate limiting. The built-in limit is per server instance only.
+- Optional, and paid: AWS WAF rate limiting. The built-in limit is per server instance only.
+- Set an AWS Budgets alert so unexpected charges are noticed early.
