@@ -7,9 +7,23 @@ const PATHS = {
   back: "M19 12H5 M11 6l-6 6 6 6",
   check: "M5 12.500l4.500 4.500L19 7",
   shield: "M12 3l8 3v6c0 4.500-3.200 7.800-8 9-4.800-1.200-8-4.500-8-9V6z M8.500 12l2.500 2.500 4.500-4.500",
+  home: "M4 11l8-7 8 7 M6 10v10h12V10 M10 20v-6h4v6",
+  inbox: "M4 13l2-8h12l2 8v6H4z M4 13h5l1 3h4l1-3h5",
+  users: "M9 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M2.500 20c.8-4 3.400-6 6.500-6s5.700 2 6.500 6 M16 5a3.500 3.500 0 0 1 0 7 M18 14.500c2 .8 3.200 2.700 3.600 5.500",
+  external: "M14 4h6v6 M20 4l-9 9 M18 14v6H4V6h6",
+  logout: "M10 4H5v16h5 M15 8l4 4-4 4 M19 12H9",
+  menu: "M4 7h16 M4 12h16 M4 17h16",
+  close: "M6 6l12 12 M18 6L6 18",
+  search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M20 20l-4-4",
+  phone: "M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2C10.600 20.500 3.500 13.400 3 6a2 2 0 0 1 2-2z",
+  copy: "M9 9h11v11H9z M5 15H4V4h11v1",
+  plus: "M12 5v14 M5 12h14",
+  trend: "M3 17l6-6 4 4 8-8 M15 7h6v6",
 } as const;
 
-export default function Icon({ name }: { name: keyof typeof PATHS }) {
+export type IconName = keyof typeof PATHS;
+
+export default function Icon({ name }: { name: IconName }) {
   return (
     <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
       <path d={PATHS[name]} />

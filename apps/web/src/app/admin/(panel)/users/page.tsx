@@ -4,10 +4,5 @@ import { requirePage } from "@/server/auth/session";
 
 export default async function Page() {
   await requirePage("superadmin");
-  return (
-    <>
-      <h1>Admin users</h1>
-      <UserManager users={await listAdmins()} />
-    </>
-  );
+  return <UserManager users={await listAdmins()} />;
 }

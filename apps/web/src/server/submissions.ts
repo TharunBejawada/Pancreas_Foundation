@@ -81,3 +81,27 @@ export async function countSubmissions(type: Submission["type"]) {
   } while (start);
   return total;
 }
+
+/** Timestamps of everything received since `since`, for the activity chart. */
+export async function submissionDates(type: Submission["type"], since: string) {
+  const table = process.env.SUBMISSIONS_TABLE;
+  if (!table) throw new Error("SUBMISSIONS_TABLE is not set");
+  const dates: string[] = [];
+  let start: Record<string, unknown> | undefined;
+  do {
+    const response = await db().send(
+      new QueryCommand({
+        TableName: table,
+        IndexName: "type-createdAt",
+        KeyConditionExpression: "#type = :type AND createdAt >= :since",
+        ExpressionAttributeNames: { "#type": "type" },
+        ExpressionAttributeValues: { ":type": type, ":since": since },
+        ProjectionExpression: "createdAt",
+        ExclusiveStartKey: start,
+      }),
+    );
+    dates.push(...(response.Items ?? []).map((item) => String(item.createdAt)));
+    start = response.LastEvaluatedKey;
+  } while (start);
+  return dates;
+}

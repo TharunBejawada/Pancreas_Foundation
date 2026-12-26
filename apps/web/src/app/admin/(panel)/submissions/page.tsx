@@ -1,5 +1,6 @@
 import Link from "next/link";
-import SubmissionTable from "@/components/admin/SubmissionTable";
+import SubmissionList from "@/components/admin/SubmissionList";
+import { PageHeader } from "@/components/admin/ui";
 import { requirePage } from "@/server/auth/session";
 import { listSubmissions } from "@/server/submissions";
 
@@ -14,17 +15,19 @@ export default async function Page({ searchParams }: Props) {
 
   return (
     <>
-      <h1>Submissions</h1>
-      <nav className="tabs" aria-label="Submission type">
-        <Link href="/admin/submissions" aria-current={type === "contact" ? "page" : undefined}>Contact messages</Link>
-        <Link href="/admin/submissions?type=newsletter" aria-current={type === "newsletter" ? "page" : undefined}>Newsletter</Link>
-      </nav>
+      <PageHeader title="Submissions" description="Messages and sign-ups sent through the website.">
+        <nav className="tabs" aria-label="Submission type">
+          <Link href="/admin/submissions" aria-current={type === "contact" ? "page" : undefined}>Contact messages</Link>
+          <Link href="/admin/submissions?type=newsletter" aria-current={type === "newsletter" ? "page" : undefined}>Newsletter</Link>
+        </nav>
+      </PageHeader>
       <section className="card">
-        <SubmissionTable type={type} items={items} />
+        {/* The key clears the search box when the list changes. */}
+        <SubmissionList key={`${type}${before ?? ""}`} items={items} searchable />
       </section>
       <div className="row-actions">
-        {before && <Link className="btn ghost" href={`/admin/submissions?type=${type}`}>Newest</Link>}
-        {next && <Link className="btn ghost" href={`/admin/submissions?type=${type}&before=${encodeURIComponent(next)}`}>Older</Link>}
+        {before && <Link className="button soft" href={`/admin/submissions?type=${type}`}>Newest</Link>}
+        {next && <Link className="button soft" href={`/admin/submissions?type=${type}&before=${encodeURIComponent(next)}`}>Older</Link>}
       </div>
     </>
   );
