@@ -1,0 +1,29 @@
+.admin{min-height:100vh;background:#fff6f2}
+.admin-bar{background:#123d2b;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:14px 24px}
+.admin-bar b{font-size:17px;margin-right:auto}
+.admin-bar a{text-decoration:none;font-size:14px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+.admin-bar a[aria-current="page"]{border-color:#f28c1b}
+.admin-main{max-width:1100px;margin:0 auto;padding:32px 20px 64px;display:flex;flex-direction:column;gap:24px}
+.admin h1{font-size:28px;color:#123d2b}
+.admin .card{padding:24px}
+.admin-login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:#123d2b}
+.admin-login .card{width:100%;max-width:400px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#123d2b}
+.field input{font:16px Poppins,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid #e6d6c9;min-height:48px;box-sizing:border-box;width:100%}
+.primary{background:#5e2075;color:#fff}
+.ghost{background:transparent;color:#5e2075;border:1.5px solid #7f2a8a!important;min-height:36px;padding:0 14px;font-size:13px}
+.admin-bar .ghost{color:#fff;border-color:rgba(255,255,255,.6)!important}
+.error{color:#8a2416;font-size:14px;font-weight:500}
+.notice{background:#e6f2ec;border-radius:12px;padding:14px 18px;font-size:14px;line-height:1.6}
+.notice code{font-size:16px;font-weight:600;user-select:all;word-break:break-all}
+.stat{display:flex;flex-direction:column;gap:4px;text-decoration:none}
+.stat b{font-size:36px;color:#5e2075;line-height:1.1}
+.table-scroll{overflow-x:auto}
+.admin table{width:100%;border-collapse:collapse;font-size:14px}
+.admin th,.admin td{text-align:left;padding:10px 12px;border-bottom:1px solid #f0e2dc;vertical-align:top}
+.admin th{color:#4a5a52;font-weight:600;white-space:nowrap}
+.admin td.message{min-width:240px;white-space:pre-wrap;word-break:break-word}
+.tabs{display:flex;gap:8px}
+.tabs a{text-decoration:none;padding:8px 16px;border-radius:999px;border:1.5px solid #efdcbc;font-size:14px;font-weight:500}
+.tabs a[aria-current="page"]{background:#f6ecf7;border-color:#5e2075;color:#4a1660}
+.row-actions{display:flex;flex-wrap:wrap;gap:8px}

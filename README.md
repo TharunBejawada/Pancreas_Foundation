@@ -1,12 +1,12 @@
 # Pancreas Foundation India
 
-Monorepo for the public website and (from Phase 2) the admin area.
+Monorepo for the public website and the admin area at `/admin`.
 
 | Path | What it is |
 | --- | --- |
 | `apps/web` | Next.js app: public pages and API routes |
 | `packages/shared` | Validation rules used by both forms and APIs |
-| `infra/dynamodb.yml` | CloudFormation: DynamoDB table and the Amplify compute role |
+| `infra/stack.yml` | CloudFormation: DynamoDB table, Cognito admin pool and the Amplify compute role |
 | `amplify.yml` | Amplify Hosting build settings |
 
 ## Run locally
@@ -39,7 +39,7 @@ pnpm typecheck && pnpm test && pnpm build
 1. Create the table and role (once):
 
 ```bash
-aws cloudformation deploy --region ap-south-1 --stack-name pancreas-prod --template-file infra/dynamodb.yml --parameter-overrides Stage=prod --capabilities CAPABILITY_NAMED_IAM
+aws cloudformation deploy --region ap-south-1 --stack-name pancreas-prod --template-file infra/stack.yml --parameter-overrides Stage=prod --capabilities CAPABILITY_NAMED_IAM
 ```
 
 2. In the Amplify console choose **Create new app**, connect this GitHub repository and branch,
@@ -51,6 +51,8 @@ aws cloudformation deploy --region ap-south-1 --stack-name pancreas-prod --templ
 | `AMPLIFY_MONOREPO_APP_ROOT` | `apps/web` |
 | `SUBMISSIONS_TABLE` | `pancreas-submissions-prod` |
 | `APP_AWS_REGION` | `ap-south-1` |
+| `USER_POOL_ID` | stack output `UserPoolId` |
+| `USER_POOL_CLIENT_ID` | stack output `UserPoolClientId` |
 | `NEXT_PUBLIC_SITE_URL` | the site address, e.g. `https://main.xxxx.amplifyapp.com` |
 
 4. Under **App settings → IAM roles → Compute role**, select `pancreas-amplify-compute-prod`.
@@ -58,6 +60,17 @@ aws cloudformation deploy --region ap-south-1 --stack-name pancreas-prod --templ
 
 Do not put secrets in Amplify environment variables: the build copies the server settings
 into the deployment bundle.
+
+## First superadmin
+
+Run once, with AWS credentials that can manage the pool:
+
+```bash
+USER_POOL_ID=<stack output> pnpm seed:superadmin you@example.com
+```
+
+It prints a temporary password, which must be changed at first sign-in at `/admin/login`.
+Superadmins add and remove admins in the app; superadmin accounts are managed only by this script.
 
 ## Before going live
 

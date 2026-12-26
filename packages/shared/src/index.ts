@@ -33,3 +33,30 @@ export const newsletterSchema = z.object({
 
 export type ContactInput = z.infer<typeof contactSchema>;
 export type NewsletterInput = z.infer<typeof newsletterSchema>;
+
+export const ADMIN_ROLES = ["superadmin", "admin"] as const;
+export type AdminRole = (typeof ADMIN_ROLES)[number];
+
+/** Mirrors the Cognito password policy in infra/stack.yml. */
+export const passwordSchema = z
+  .string()
+  .min(12, "Use at least 12 characters.")
+  .max(128)
+  .regex(/[a-z]/, "Include a lower-case letter.")
+  .regex(/[A-Z]/, "Include an upper-case letter.")
+  .regex(/[0-9]/, "Include a number.")
+  .regex(/[^A-Za-z0-9]/, "Include a symbol.");
+
+const emailSchema = z.string().trim().toLowerCase().max(200).email("Please enter a valid email address.");
+
+export const loginSchema = z.object({ email: emailSchema, password: z.string().min(1, "Enter your password.").max(128) });
+
+export const newPasswordSchema = z.object({
+  email: emailSchema,
+  session: z.string().min(1).max(4096),
+  password: passwordSchema,
+});
+
+export const createAdminSchema = z.object({ email: emailSchema });
+
+export const adminActionSchema = z.object({ action: z.enum(["disable", "enable", "reset-password"]) });
