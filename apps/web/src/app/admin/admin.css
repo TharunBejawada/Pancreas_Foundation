@@ -1,7 +1,7 @@
 .admin{--ink:#1f2a24;--muted:#5b6b63;--green:#123d2b;--plum:#5e2075;--purple:#7f2a8a;--orange:#d97706;--line:#f0e4dc;--wash:#fbf7f5;min-height:100vh;background:var(--wash)}
-.admin h1{font-size:28px;color:var(--green)}
-.admin h2{font-size:17px;color:var(--green)}
-.admin .card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 4px 18px rgba(18,61,43,.06);padding:22px}
+.admin h1:not(.public-preview *){font-size:28px;color:var(--green)}
+.admin h2:not(.public-preview *){font-size:17px;color:var(--green)}
+.admin .card:not(.public-preview *){background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 4px 18px rgba(18,61,43,.06);padding:22px}
 .admin a.card:hover{opacity:1}
 
 /* Shell */

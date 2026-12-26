@@ -1,4 +1,4 @@
-// Loads the sample article and condition page from the design as drafts.
+// Loads the sample pages from the design as drafts.
 // Usage: CONTENT_TABLE=pancreas-content-prod pnpm seed:content
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";

@@ -10,7 +10,7 @@ import { uploadImage } from "./uploadImage";
 
 function Tool({ label, on, onClick, children }: { label: string; on?: boolean; onClick: () => void; children: ReactNode }) {
   return (
-    <button type="button" className="tool" aria-label={label} title={label} aria-pressed={on} onClick={onClick}>
+    <button type="button" className="tool" aria-label={label} title={label} aria-pressed={on} onMouseDown={(event) => event.preventDefault()} onClick={onClick}>
       {children}
     </button>
   );

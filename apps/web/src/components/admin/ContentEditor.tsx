@@ -13,7 +13,8 @@ import { PageHeader } from "./ui";
 
 type Data = Record<string, unknown>;
 type Item = { title: string; text: string };
-type Props = { kind: ContentKind; item: ContentInput & { data: object }; savedSlug?: string; others: { slug: string; title: string }[] };
+export type Others = Record<"conditions" | "procedures", { slug: string; title: string }[]>;
+type Props = { kind: ContentKind; item: ContentInput & { data: object }; savedSlug?: string; others: Others };
 
 const read = (data: Data, path: string) => path.split(".").reduce<unknown>((value, key) => (value as Data | undefined)?.[key], data);
 
@@ -73,7 +74,7 @@ function Control({ field, value, others, onChange }: { field: Field; value: unkn
     case "tags":
     case "related": {
       const chosen = value as string[];
-      const options = field.type === "tags" ? field.options : others.map((other) => ({ value: other.slug, label: other.title }));
+      const options = field.type === "related" ? others[field.source].map((other) => ({ value: other.slug, label: other.title })) : field.options;
       return (
         <fieldset className="chips">
           <legend>{field.label}</legend>

@@ -21,6 +21,7 @@ const PATHS = {
   trend: "M3 17l6-6 4 4 8-8 M15 7h6v6",
   article: "M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8 M8 16h8",
   heart: "M12 20S4 15 4 9a4 4 0 0 1 8-1.500A4 4 0 0 1 20 9c0 6-8 11-8 11z",
+  pulse: "M3 12h4l2.5-7 5 14 2.5-7h4",
   image: "M4 5h16v14H4z M4 16l5-5 4 4 3-3 4 4 M9 8.500a1 1 0 1 0 0 2 1 1 0 0 0 0-2z",
   up: "M6 15l6-6 6 6",
   down: "M6 9l6 6 6-6",

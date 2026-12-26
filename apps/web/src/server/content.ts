@@ -1,11 +1,11 @@
 import "server-only";
 
 import { DeleteCommand, GetCommand, PutCommand, QueryCommand, TransactWriteCommand } from "@aws-sdk/lib-dynamodb";
-import { contentSchemas, type ConditionData, type ContentItem, type ContentKind, type PostData } from "@pancreas/shared";
+import { contentSchemas, type ConditionData, type ContentItem, type ContentKind, type PostData, type ProcedureData } from "@pancreas/shared";
 import { cache } from "react";
 import { db } from "./db";
 
-type DataOf = { blogs: PostData; conditions: ConditionData };
+type DataOf = { blogs: PostData; conditions: ConditionData; procedures: ProcedureData };
 
 export class ContentError extends Error {
   constructor(message: string, readonly status: number) {
@@ -59,6 +59,11 @@ export async function publishedPosts() {
 export async function publishedConditions() {
   const conditions = await listContent("conditions");
   return conditions.filter((item) => item.status === "published").sort((a, b) => a.data.order - b.data.order || a.title.localeCompare(b.title));
+}
+
+export async function publishedProcedures() {
+  const procedures = await listContent("procedures");
+  return procedures.filter((item) => item.status === "published").sort((a, b) => a.data.order - b.data.order || a.title.localeCompare(b.title));
 }
 
 type Input = Omit<ContentItem, "createdAt" | "updatedAt" | "updatedBy"> & { updatedAt?: string };

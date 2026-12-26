@@ -81,11 +81,11 @@ Superadmins add and remove admins in the app; superadmin accounts are managed on
 - Optional, and paid: AWS WAF rate limiting. The built-in limit is per server instance only.
 - Set an AWS Budgets alert so unexpected charges are noticed early.
 
-## Blog posts and conditions
+## Blog posts, conditions and procedures
 
-Admins manage both under **Blog posts** and **Conditions**. A page is visible to the public only once published. Images are resized in the browser, stored in the private `MediaBucket` and served from `/media/`.
+Admins manage them under **Blog posts**, **Conditions** and **Procedures** (public at `/treatments/<url>`). A page is visible to the public only once published. Images are resized in the browser, stored in the private `MediaBucket` and served from `/media/`.
 
-To load the sample article and condition page from the design as drafts:
+To load the sample pages from the design as drafts:
 
 ```bash
 CONTENT_TABLE=<stack output ContentTableName> pnpm seed:content

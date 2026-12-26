@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const CONTENT_KINDS = ["blogs", "conditions"] as const;
+export const CONTENT_KINDS = ["blogs", "conditions", "procedures"] as const;
 export type ContentKind = (typeof CONTENT_KINDS)[number];
 
 export const POST_CATEGORIES = [
@@ -16,6 +16,12 @@ export const CONDITION_GROUPS = [
   { value: "pancreatitis", label: "Pancreatitis", text: "Inflammation of the pancreas, which can be sudden or long-lasting." },
   { value: "tumours", label: "Tumours and cysts", text: "Growths in the pancreas, from harmless cysts to cancers that need expert care." },
   { value: "other", label: "Other conditions", text: "Problems that follow pancreatic disease or affect how the pancreas works." },
+] as const;
+
+export const PROCEDURE_GROUPS = [
+  { value: "surgery", label: "Pancreas surgery" },
+  { value: "endoscopy", label: "Endoscopic procedures" },
+  { value: "medical", label: "Medical and supportive care" },
 ] as const;
 
 export const CONDITION_TAGS = ["Common", "Rare", "Long-term", "Specialist care", "Can be urgent", "From birth"] as const;
@@ -113,6 +119,35 @@ export const conditionSchema = z.object({
   related: z.array(z.string().max(100)).max(6).default([]),
 });
 
+const slugs = z.array(z.string().max(100)).max(6).default([]);
+
+export const procedureSchema = z.object({
+  group: z.enum(["surgery", "endoscopy", "medical"]).default("surgery"),
+  order: z.coerce.number().int().min(0).max(999).default(100),
+  summary: line(400),
+  cardImage: image,
+  eyebrow: line(100),
+  subtitle: line(),
+  intro: text,
+  cover: image,
+  guideUrl: z.union([z.literal(""), z.string().trim().max(1000).regex(LINK_HREF, "That guide address is not allowed.")]).default(""),
+  overview: z.object({ heading: line(), text, image, caption: line(), typesHeading: line(), types: items }).prefault({}),
+  whoNeeds: section({ conditions: slugs, items }),
+  symptoms: section({ items: lines }),
+  tests: section({ items }),
+  steps: section({ items }),
+  preparation: section({ heading: line(), before: lines, bring: lines }),
+  compare: section({ heading: line(), firstTitle: line(), firstText: line(800), firstPoints: lines, secondTitle: line(), secondText: line(800), secondPoints: lines }),
+  outcomes: section({ benefits: items, risks: items }),
+  recovery: section({ stages: items }),
+  diet: section({ heading: line(), more: lines, less: lines, tipTitle: line(), tips: lines }),
+  team: section({ members: items }),
+  terms: section({ items }),
+  faqs: items,
+  related: slugs,
+});
+
+export type ProcedureData = z.infer<typeof procedureSchema>;
 export type PostData = z.infer<typeof postSchema>;
 export type ConditionData = z.infer<typeof conditionSchema>;
 
@@ -147,7 +182,13 @@ export const contentSchemas = {
     const missing = [!summary && "a card summary", !intro && "an introduction"].filter(Boolean);
     if (missing.length) context.addIssue({ code: "custom", message: `Before publishing, add ${missing.join(", ")}.` });
   }),
+  procedures: z.object({ ...common, data: procedureSchema }).superRefine((item, context) => {
+    if (item.status !== "published") return;
+    const { summary, intro } = item.data;
+    const missing = [!summary && "a card summary", !intro && "an introduction"].filter(Boolean);
+    if (missing.length) context.addIssue({ code: "custom", message: `Before publishing, add ${missing.join(", ")}.` });
+  }),
 } as const;
 
 export type ContentInput = { title: string; slug: string; status: "draft" | "published"; seo: { title: string; description: string; keywords: string }; updatedAt?: string };
-export type ContentItem<Data = PostData | ConditionData> = ContentInput & { data: Data; createdAt: string; updatedAt: string; updatedBy: string };
+export type ContentItem<Data = PostData | ConditionData | ProcedureData> = ContentInput & { data: Data; createdAt: string; updatedAt: string; updatedBy: string };

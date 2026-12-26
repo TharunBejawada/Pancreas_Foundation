@@ -17,6 +17,7 @@ export default function Sidebar({ email, superadmin }: { email: string; superadm
     { href: "/admin", label: "Dashboard", icon: "home" },
     { href: "/admin/content/blogs", label: "Blog posts", icon: "article" },
     { href: "/admin/content/conditions", label: "Conditions", icon: "heart" },
+    { href: "/admin/content/procedures", label: "Procedures", icon: "pulse" },
     { href: "/admin/submissions", label: "Submissions", icon: "inbox" },
     ...(superadmin ? [{ href: "/admin/users", label: "Admin users", icon: "users" } as Item] : []),
   ];

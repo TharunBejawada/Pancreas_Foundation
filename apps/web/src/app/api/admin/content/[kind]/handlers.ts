@@ -1,12 +1,13 @@
-import { CONTENT_KINDS, contentSchemas, type ContentItem, type ContentKind } from "@pancreas/shared";
+import { contentSchemas, type ContentItem } from "@pancreas/shared";
 import type { ZodType } from "zod";
+import { isKind } from "@/lib/contentFields";
 import { ContentError, saveContent } from "@/server/content";
 import { fail, readJson } from "@/server/http";
 
 /** Long articles are far bigger than the other forms; DynamoDB's own limit is 400 KB. */
 const MAX_BYTES = 300 * 1024;
 
-export const isKind = (value: string): value is ContentKind => (CONTENT_KINDS as readonly string[]).includes(value);
+export { isKind };
 
 export async function save(request: Request, kind: string, user: string, previousSlug?: string) {
   if (!isKind(kind)) return fail("Not found.", 404);

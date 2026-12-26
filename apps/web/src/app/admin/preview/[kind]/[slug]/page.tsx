@@ -2,8 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ArticleView from "@/components/content/ArticleView";
 import ConditionView from "@/components/content/ConditionView";
+import ProcedureView, { linkedPages } from "@/components/content/ProcedureView";
 import { requirePage } from "@/server/auth/session";
-import { getContent, publishedConditions, publishedPosts } from "@/server/content";
+import { getContent, publishedConditions, publishedPosts, publishedProcedures } from "@/server/content";
 
 /** Shows a draft exactly as the public page would, to signed-in admins only. */
 export default async function Preview({ params }: { params: Promise<{ kind: string; slug: string }> }) {
@@ -20,12 +21,16 @@ export default async function Preview({ params }: { params: Promise<{ kind: stri
     if (!item) notFound();
     const published = await publishedConditions();
     view = <ConditionView item={item} related={item.data.related.flatMap((related) => published.find((other) => other.slug === related) ?? [])} />;
+  } else if (kind === "procedures") {
+    const item = await getContent(kind, slug);
+    if (!item) notFound();
+    view = <ProcedureView item={item} {...linkedPages(item, await publishedConditions(), await publishedProcedures())} />;
   } else {
     notFound();
   }
 
   return (
-    <div style={{ background: "#fff" }}>
+    <div className="public-preview" style={{ background: "#fff" }}>
       <div className="preview-bar">Preview · this is how the page will look. <Link href={`/admin/content/${kind}/${slug}`}>Back to editing</Link></div>
       <main>{view}</main>
     </div>

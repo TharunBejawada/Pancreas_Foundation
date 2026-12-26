@@ -30,6 +30,7 @@ export default async function Dashboard() {
   const actions: { label: string; icon: IconName; href: string }[] = [
     { label: "Write an article", icon: "article", href: "/admin/content/blogs/new" },
     { label: "Add a condition", icon: "heart", href: "/admin/content/conditions/new" },
+    { label: "Add a procedure", icon: "pulse", href: "/admin/content/procedures/new" },
     { label: "Read messages", icon: "inbox", href: "/admin/submissions" },
     ...(session.role === "superadmin" ? [{ label: "Add or manage admins", icon: "users" as const, href: "/admin/users" }] : []),
     { label: "Open the website", icon: "external", href: "/" },

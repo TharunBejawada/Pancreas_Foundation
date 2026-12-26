@@ -1,724 +1,1041 @@
 [
- {
-  "kind": "blogs",
-  "title": "Whipple surgery explained: what to expect before, during and after",
-  "slug": "whipple-surgery-explained",
-  "status": "draft",
-  "seo": {
-   "title": "Whipple surgery explained | Pancreas Foundation India",
-   "description": "How the Whipple procedure is done, how long recovery takes and the questions every family should ask.",
-   "keywords": "whipple surgery, pancreaticoduodenectomy, pancreas surgery recovery"
+  {
+    "kind": "blogs",
+    "title": "Whipple surgery explained: what to expect before, during and after",
+    "slug": "whipple-surgery-explained",
+    "status": "draft",
+    "seo": {
+      "title": "Whipple surgery explained | Pancreas Foundation India",
+      "description": "How the Whipple procedure is done, how long recovery takes and the questions every family should ask.",
+      "keywords": "whipple surgery, pancreaticoduodenectomy, pancreas surgery recovery"
+    },
+    "data": {
+      "category": "Treatment explainers",
+      "excerpt": "The Whipple procedure is one of the most important operations for pancreatic tumours. Our surgeons explain how it is done, how long recovery takes, and the questions every family should ask.",
+      "cover": {
+        "src": "/images/robotic-surgery.jpg",
+        "alt": "Surgeon at a robotic surgery console"
+      },
+      "featured": true,
+      "publishedOn": "2026-12-09",
+      "authorName": "Dr. ABC",
+      "authorTitle": "Surgical gastroenterologist",
+      "authorBio": "Founder and Chairman of Pancreas Foundation India. Surgical gastroenterologist specialising in pancreatic and robotic surgery.",
+      "reviewedBy": "Dr. XYZ",
+      "keyPoints": [
+        "The Whipple procedure removes the head of the pancreas, the first part of the small intestine, the gallbladder and part of the bile duct.",
+        "It is mainly used for tumours in the head of the pancreas and nearby areas.",
+        "Most people stay in hospital for one to two weeks and need a few months to feel fully recovered.",
+        "Many people need enzyme capsules with meals afterwards, and some develop diabetes."
+      ],
+      "body": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "What is the Whipple procedure?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The Whipple procedure, also called a pancreaticoduodenectomy, is a major operation on the pancreas. The surgeon removes the head of the pancreas together with the first part of the small intestine (the duodenum), the gallbladder and the lower end of the bile duct. Sometimes part of the stomach is removed too."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The remaining pancreas, bile duct and stomach are then joined to the small intestine, so that food, bile and digestive juices can flow normally again."
+              }
+            ]
+          },
+          {
+            "type": "image",
+            "attrs": {
+              "src": "/images/laparoscopy.png",
+              "alt": "Laparoscopic view of pancreatic surgery",
+              "title": "Keyhole (laparoscopic) surgery uses a few small cuts and a camera instead of one large cut."
+            }
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Who needs it?"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Your doctor may recommend a Whipple procedure for:"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Cancer in the head of the pancreas"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Tumours of the bile duct, ampulla or duodenum"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Some pancreatic cysts and neuroendocrine tumours"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A few cases of chronic pancreatitis with severe pain"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Not everyone with these conditions needs surgery. Your team will look at scans, blood tests and your general health before deciding together with you."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Before surgery"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Before the operation you will usually have:"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "CT or MRI scans, and sometimes an endoscopic ultrasound"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Blood tests, heart and lung checks"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "A meeting with the surgeon and anaesthetist to discuss risks and benefits"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Advice on nutrition, stopping smoking and staying active"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "blockquote",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "“Write down every question before you meet the surgeon. There is no such thing as a silly question about your own operation.” Dr. ABC"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "On the day of surgery"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "The operation is done under general anaesthesia and usually takes between five and eight hours. It may be done through one larger cut (open surgery), or through small cuts using laparoscopic or robotic instruments, depending on your condition and the centre."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Recovery in hospital"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "After surgery you will be looked after closely, sometimes in intensive care for the first day or two. Most people start sipping fluids within a day or two and slowly move on to soft food. A typical hospital stay is one to two weeks."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Your team will watch for common problems such as a leak from the join in the pancreas, slow emptying of the stomach, infection or bleeding. Most of these can be treated."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "Life after a Whipple"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "Most people need two to three months to regain their energy. Small, frequent meals are easier to manage than three large ones. Many people need pancreatic enzyme capsules with food to digest properly, and some develop diabetes, which your doctor will check for."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "If the surgery was for cancer, your oncologist may recommend chemotherapy afterwards. Regular follow-up visits are an important part of recovery."
+              }
+            ]
+          }
+        ]
+      },
+      "warning": {
+        "title": "Call your surgical team or go to hospital if you notice",
+        "items": [
+          "Fever or shivering",
+          "Increasing pain in the tummy, or a swollen tummy",
+          "Repeated vomiting or being unable to keep fluids down",
+          "Yellow skin or eyes",
+          "Redness, pus or fluid leaking from the wound"
+        ]
+      },
+      "topics": [
+        "Pancreatic cancer",
+        "Whipple surgery",
+        "Recovery",
+        "Diet",
+        "Enzymes"
+      ]
+    }
   },
-  "data": {
-   "category": "Treatment explainers",
-   "excerpt": "The Whipple procedure is one of the most important operations for pancreatic tumours. Our surgeons explain how it is done, how long recovery takes, and the questions every family should ask.",
-   "cover": {
-    "src": "/images/robotic-surgery.jpg",
-    "alt": "Surgeon at a robotic surgery console"
-   },
-   "featured": true,
-   "publishedOn": "2026-12-09",
-   "authorName": "Dr. ABC",
-   "authorTitle": "Surgical gastroenterologist",
-   "authorBio": "Founder and Chairman of Pancreas Foundation India. Surgical gastroenterologist specialising in pancreatic and robotic surgery.",
-   "reviewedBy": "Dr. XYZ",
-   "keyPoints": [
-    "The Whipple procedure removes the head of the pancreas, the first part of the small intestine, the gallbladder and part of the bile duct.",
-    "It is mainly used for tumours in the head of the pancreas and nearby areas.",
-    "Most people stay in hospital for one to two weeks and need a few months to feel fully recovered.",
-    "Many people need enzyme capsules with meals afterwards, and some develop diabetes."
-   ],
-   "body": {
-    "type": "doc",
-    "content": [
-     {
-      "type": "heading",
-      "attrs": {
-       "level": 2
+  {
+    "kind": "conditions",
+    "title": "Chronic pancreatitis",
+    "slug": "chronic-pancreatitis",
+    "status": "draft",
+    "seo": {
+      "title": "Chronic pancreatitis: symptoms, causes and treatment | Pancreas Foundation India",
+      "description": "Symptoms, causes, diagnosis and treatment of chronic pancreatitis, explained simply.",
+      "keywords": "chronic pancreatitis, chronic pancreatitis treatment, pancreatitis symptoms"
+    },
+    "data": {
+      "group": "pancreatitis",
+      "order": 2,
+      "summary": "Long-term inflammation that slowly damages the pancreas, causing pain, weight loss and digestive problems.",
+      "cardImage": {
+        "src": "/images/condition-pancreatitis.png",
+        "alt": "Illustration of an inflamed pancreas"
       },
-      "content": [
-       {
-        "type": "text",
-        "text": "What is the Whipple procedure?"
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "The Whipple procedure, also called a pancreaticoduodenectomy, is a major operation on the pancreas. The surgeon removes the head of the pancreas together with the first part of the small intestine (the duodenum), the gallbladder and the lower end of the bile duct. Sometimes part of the stomach is removed too."
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "The remaining pancreas, bile duct and stomach are then joined to the small intestine, so that food, bile and digestive juices can flow normally again."
-       }
-      ]
-     },
-     {
-      "type": "image",
-      "attrs": {
-       "src": "/images/laparoscopy.png",
-       "alt": "Laparoscopic view of pancreatic surgery",
-       "title": "Keyhole (laparoscopic) surgery uses a few small cuts and a camera instead of one large cut."
-      }
-     },
-     {
-      "type": "heading",
-      "attrs": {
-       "level": 2
+      "tags": [
+        "Common",
+        "Long-term"
+      ],
+      "subtitle": "Symptoms, causes, diagnosis and treatment",
+      "intro": "Chronic pancreatitis is long-term inflammation that slowly damages the pancreas. With early diagnosis and the right treatment, pain, digestion and blood sugar can all be managed well.",
+      "reviewerName": "Dr. ABC",
+      "reviewerTitle": "Surgical gastroenterologist",
+      "reviewedOn": "2026-12-01",
+      "overview": {
+        "text": "The pancreas sits behind the stomach. It makes enzymes that digest food and insulin that controls blood sugar. In chronic pancreatitis, inflammation keeps returning or never settles, and slowly scars the pancreas.\n\nAs scarring grows, the pancreas makes fewer enzymes and less insulin. This leads to ongoing pain, weight loss, oily stools and diabetes. Unlike acute pancreatitis, which comes on suddenly and often heals, the damage in chronic pancreatitis is permanent, but very treatable.",
+        "image": {
+          "src": "/images/hero-pancreas.png",
+          "alt": "The pancreas, bile duct and small bowel"
+        }
       },
-      "content": [
-       {
-        "type": "text",
-        "text": "Who needs it?"
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "Your doctor may recommend a Whipple procedure for:"
-       }
-      ]
-     },
-     {
-      "type": "bulletList",
-      "content": [
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "Cancer in the head of the pancreas"
-           }
-          ]
-         }
+      "types": {
+        "intro": "Doctors group chronic pancreatitis by its cause. Knowing your type helps your specialist choose the right treatment, and tells you if family members should be checked.",
+        "items": [
+          {
+            "title": "Alcohol-related chronic pancreatitis",
+            "text": "The most common type in adults. Long-term heavy drinking damages the pancreas slowly. Stopping alcohol completely is the key step."
+          },
+          {
+            "title": "Tropical chronic pancreatitis",
+            "text": "Seen mainly in South India and not linked to alcohol. Often begins in childhood or the teens, with large pancreatic stones and early diabetes."
+          },
+          {
+            "title": "Hereditary chronic pancreatitis",
+            "text": "Caused by gene changes such as PRSS1 or SPINK1. Starts young, and family members may be offered genetic testing."
+          },
+          {
+            "title": "Obstructive chronic pancreatitis",
+            "text": "A stone, scar or tumour blocks the main duct. Relieving the blockage by endoscopy or surgery eases symptoms."
+          },
+          {
+            "title": "Autoimmune chronic pancreatitis",
+            "text": "The immune system attacks the pancreas. It can look like a tumour on scans, but responds well to steroid medicines."
+          },
+          {
+            "title": "Idiopathic chronic pancreatitis",
+            "text": "No clear cause is found even after tests. It is common, and it is treated in the same way as the other types."
+          }
         ]
-       },
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "Tumours of the bile duct, ampulla or duodenum"
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "Some pancreatic cysts and neuroendocrine tumours"
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "A few cases of chronic pancreatitis with severe pain"
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "Not everyone with these conditions needs surgery. Your team will look at scans, blood tests and your general health before deciding together with you."
-       }
-      ]
-     },
-     {
-      "type": "heading",
-      "attrs": {
-       "level": 2
       },
-      "content": [
-       {
-        "type": "text",
-        "text": "Before surgery"
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "Before the operation you will usually have:"
-       }
-      ]
-     },
-     {
-      "type": "bulletList",
-      "content": [
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "CT or MRI scans, and sometimes an endoscopic ultrasound"
-           }
-          ]
-         }
+      "causes": {
+        "intro": "Chronic pancreatitis usually develops from a mix of lifestyle, genes and medical conditions. In some people no cause is found, which is called idiopathic pancreatitis.",
+        "common": [
+          "Long-term heavy alcohol use",
+          "Smoking and chewing tobacco",
+          "Gene changes that run in families",
+          "A blocked duct from stones or scarring",
+          "Repeated attacks of acute pancreatitis"
+        ],
+        "risk": [
+          "Family history of pancreatitis",
+          "Living in South India (tropical type)",
+          "High triglyceride or calcium levels",
+          "Autoimmune conditions",
+          "Poor nutrition in early life",
+          "Cystic fibrosis gene changes"
         ]
-       },
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "Blood tests, heart and lung checks"
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "A meeting with the surgeon and anaesthetist to discuss risks and benefits"
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "listItem",
-        "content": [
-         {
-          "type": "paragraph",
-          "content": [
-           {
-            "type": "text",
-            "text": "Advice on nutrition, stopping smoking and staying active"
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "type": "blockquote",
-      "content": [
-       {
-        "type": "paragraph",
-        "content": [
-         {
-          "type": "text",
-          "text": "“Write down every question before you meet the surgeon. There is no such thing as a silly question about your own operation.” Dr. ABC"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "type": "heading",
-      "attrs": {
-       "level": 2
       },
-      "content": [
-       {
-        "type": "text",
-        "text": "On the day of surgery"
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "The operation is done under general anaesthesia and usually takes between five and eight hours. It may be done through one larger cut (open surgery), or through small cuts using laparoscopic or robotic instruments, depending on your condition and the centre."
-       }
-      ]
-     },
-     {
-      "type": "heading",
-      "attrs": {
-       "level": 2
+      "symptoms": {
+        "intro": "Early symptoms are often mistaken for acidity or gas. Over time they become more frequent and begin to affect digestion and blood sugar.",
+        "early": [
+          "Upper belly pain that comes and goes",
+          "Pain spreading to the back",
+          "Pain that worsens after meals",
+          "Nausea and feeling full quickly"
+        ],
+        "later": [
+          "Constant or severe belly pain",
+          "Pale, oily, foul-smelling stools",
+          "Weight loss without trying",
+          "Diabetes or high blood sugar",
+          "Yellow eyes or skin (jaundice)"
+        ],
+        "urgent": "Severe pain that won't settle, repeated vomiting, fever, or vomiting blood needs emergency care. Call 112 or go to the nearest hospital."
       },
-      "content": [
-       {
-        "type": "text",
-        "text": "Recovery in hospital"
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "After surgery you will be looked after closely, sometimes in intensive care for the first day or two. Most people start sipping fluids within a day or two and slowly move on to soft food. A typical hospital stay is one to two weeks."
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "Your team will watch for common problems such as a leak from the join in the pancreas, slow emptying of the stomach, infection or bleeding. Most of these can be treated."
-       }
-      ]
-     },
-     {
-      "type": "heading",
-      "attrs": {
-       "level": 2
+      "diagnosis": {
+        "intro": "No single test is enough. Specialists combine these steps to confirm chronic pancreatitis and find its cause.",
+        "steps": [
+          {
+            "title": "History and examination",
+            "text": "Symptoms, habits, family history and a check of the belly."
+          },
+          {
+            "title": "Blood tests",
+            "text": "Blood sugar, HbA1c, liver tests, calcium and triglycerides."
+          },
+          {
+            "title": "Stool elastase",
+            "text": "Shows whether the pancreas makes enough enzymes."
+          },
+          {
+            "title": "CT scan",
+            "text": "Shows stones, calcium deposits and swelling."
+          },
+          {
+            "title": "MRCP",
+            "text": "A detailed MRI view of the pancreatic and bile ducts."
+          },
+          {
+            "title": "Endoscopic ultrasound",
+            "text": "Picks up early changes from close up."
+          }
+        ]
       },
-      "content": [
-       {
-        "type": "text",
-        "text": "Life after a Whipple"
-       }
+      "treatment": {
+        "intro": "The damage in chronic pancreatitis cannot be reversed, but the right treatment controls pain, replaces what the pancreas can no longer make and stops things getting worse. Doctors follow a step-up approach, moving to the next step only when needed.",
+        "steps": [
+          {
+            "title": "Lifestyle and diet",
+            "text": "No alcohol, no smoking, small low-fat meals. Everyone starts here."
+          },
+          {
+            "title": "Medicines",
+            "text": "Pain relief, enzyme capsules, vitamins and diabetes care."
+          },
+          {
+            "title": "Endoscopy",
+            "text": "When stones or a narrowed duct block the flow of juices."
+          },
+          {
+            "title": "Surgery",
+            "text": "When pain persists, or other treatments have not worked."
+          }
+        ],
+        "goals": [
+          "Control pain so you can eat, sleep and work",
+          "Help your body digest food and absorb nutrients",
+          "Keep blood sugar in a safe range",
+          "Slow further damage and catch problems early"
+        ]
+      },
+      "medicines": {
+        "intro": "The first line of care for almost everyone. Most people with chronic pancreatitis stay on some of these for life, and many never need a procedure.",
+        "items": [
+          {
+            "title": "Pain relief",
+            "text": "Started with simple painkillers and stepped up slowly. Strong opioids are used carefully and for short periods."
+          },
+          {
+            "title": "Enzyme capsules (PERT)",
+            "text": "Taken with the first bite of every meal and snack. They help digest fat, stop oily stools and help weight gain."
+          },
+          {
+            "title": "Diabetes care",
+            "text": "Type 3c diabetes needs regular sugar checks. Many people need insulin, adjusted to meals and enzymes."
+          },
+          {
+            "title": "Vitamins and bone health",
+            "text": "Vitamins A, D, E and K, calcium, and a bone scan every few years to prevent osteoporosis."
+          },
+          {
+            "title": "Antioxidants",
+            "text": "Selenium, vitamin C, vitamin E and methionine may ease pain in some patients."
+          },
+          {
+            "title": "Dietitian support",
+            "text": "A personal meal plan with enough protein and calories to regain weight and strength."
+          }
+        ],
+        "image": {
+          "src": "/images/condition-diabetes.png",
+          "alt": "Diabetes care in chronic pancreatitis"
+        },
+        "expect": "most people feel better within a few weeks of the right enzyme dose and a clear pain plan."
+      },
+      "endoscopy": {
+        "intro": "When stones or a narrowed duct block the flow of pancreatic juice, a specialist can often clear it from the inside, without surgery. This usually brings good pain relief.",
+        "items": [
+          {
+            "title": "ERCP and stone removal",
+            "text": "Clears stones from the pancreatic duct so juices can drain and pain eases."
+          },
+          {
+            "title": "Pancreatic duct stenting",
+            "text": "A small tube holds a narrowed duct open. It is usually changed every few months."
+          },
+          {
+            "title": "ESWL",
+            "text": "Shock waves from outside the body break large stones so ERCP can remove them."
+          },
+          {
+            "title": "Pseudocyst drainage",
+            "text": "Endoscopic ultrasound guides a stent that drains fluid into the stomach."
+          },
+          {
+            "title": "Celiac plexus block",
+            "text": "An injection near the nerves that carry pain signals, for severe pain."
+          },
+          {
+            "title": "Bile duct stenting",
+            "text": "Relieves jaundice when swelling squeezes the bile duct."
+          }
+        ]
+      },
+      "surgery": {
+        "intro": "Surgery is not a last resort. In the right patient, done at the right time, it can give lasting pain relief and protect the pancreas that is left.",
+        "advisedFor": [
+          "Pain that does not settle with medicines or endoscopy",
+          "A blockage endoscopy cannot clear",
+          "A swollen pancreatic head pressing on nearby ducts",
+          "When cancer cannot be ruled out"
+        ],
+        "items": [
+          {
+            "title": "Frey procedure",
+            "text": "Opens the duct and cores out the swollen head. The most common surgery for this condition."
+          },
+          {
+            "title": "Puestow procedure",
+            "text": "Joins a widened duct to a loop of bowel so juices drain freely."
+          },
+          {
+            "title": "Distal pancreatectomy",
+            "text": "Removes the diseased body or tail, often by keyhole surgery."
+          },
+          {
+            "title": "Whipple procedure",
+            "text": "For disease mainly in the head, or when cancer is a concern."
+          },
+          {
+            "title": "Total pancreatectomy with islet transplant",
+            "text": "For selected severe cases, saving insulin cells where possible."
+          },
+          {
+            "title": "Robotic and laparoscopic surgery",
+            "text": "Smaller cuts, less pain and a faster return home, where suitable."
+          }
+        ],
+        "image": {
+          "src": "/images/robotic-surgery.jpg",
+          "alt": "Robotic surgery for chronic pancreatitis"
+        }
+      },
+      "complications": {
+        "intro": "Without treatment, chronic pancreatitis can affect digestion, blood sugar and everyday life. Regular follow-up helps your specialist catch these early.",
+        "items": [
+          {
+            "title": "Type 3c diabetes",
+            "text": "Damage to insulin-making cells raises blood sugar. Needs regular checks and often insulin."
+          },
+          {
+            "title": "Malnutrition and weight loss",
+            "text": "Poor digestion means the body cannot absorb enough food and vitamins."
+          },
+          {
+            "title": "Weak bones",
+            "text": "Low vitamin D and calcium can lead to osteoporosis and fractures."
+          },
+          {
+            "title": "Pseudocysts",
+            "text": "Fluid collections that can cause pain or pressure, and may need drainage."
+          },
+          {
+            "title": "Bile duct narrowing",
+            "text": "Swelling can squeeze the bile duct and cause jaundice."
+          },
+          {
+            "title": "Pancreatic cancer",
+            "text": "The risk is higher than average, so regular follow-up scans are important."
+          }
+        ]
+      },
+      "diet": {
+        "intro": "Food is part of treatment. A dietitian can help you eat enough to keep your weight up while keeping pain and digestion under control.",
+        "good": [
+          "Dal, eggs, paneer, fish and lean chicken for protein",
+          "Rice, roti, idli and well-cooked vegetables",
+          "Fruits and plenty of water through the day",
+          "Oil in moderation, cooked at home"
+        ],
+        "avoid": [
+          "Alcohol in any form",
+          "Deep-fried snacks and heavy curries",
+          "Large meals late at night",
+          "Skipping meals or enzyme doses"
+        ],
+        "habits": [
+          {
+            "title": "Stop alcohol completely",
+            "text": "Even small amounts can trigger pain and further damage."
+          },
+          {
+            "title": "Quit smoking and tobacco",
+            "text": "It speeds up damage and raises cancer risk."
+          },
+          {
+            "title": "Eat small, balanced meals",
+            "text": "Five to six small meals a day, with moderate fat."
+          },
+          {
+            "title": "Take enzymes with food",
+            "text": "With the first bite of every meal and snack."
+          },
+          {
+            "title": "Check blood sugar",
+            "text": "Regular tests catch diabetes early."
+          },
+          {
+            "title": "Keep follow-up visits",
+            "text": "Scans and tests spot problems early."
+          }
+        ],
+        "image": {
+          "src": "/images/diet.jpg",
+          "alt": "Healthy Indian food for chronic pancreatitis"
+        }
+      },
+      "seeDoctor": [
+        "Belly pain that keeps coming back",
+        "Pain spreading to the back",
+        "Oily or pale stools",
+        "Weight loss without trying",
+        "New or hard-to-control diabetes",
+        "Yellow eyes or skin",
+        "A family history of pancreatitis"
+      ],
+      "faqs": [
+        {
+          "title": "Can chronic pancreatitis be cured?",
+          "text": "The damage cannot be reversed, but treatment can control pain, improve digestion and manage diabetes so you can live a full life."
+        },
+        {
+          "title": "What is the best treatment for chronic pancreatitis?",
+          "text": "It depends on the type and stage. Most people need medicines, enzyme capsules and lifestyle changes. Endoscopy or surgery helps when ducts are blocked or pain stays severe."
+        },
+        {
+          "title": "Does chronic pancreatitis lead to cancer?",
+          "text": "The risk is higher than average, so regular check-ups are advised, but most people never develop cancer."
+        },
+        {
+          "title": "What should I eat with chronic pancreatitis?",
+          "text": "Small, frequent meals with good protein and moderate fat, taken with enzyme capsules. Avoid alcohol and deep-fried food."
+        },
+        {
+          "title": "Is surgery always needed?",
+          "text": "No. Many people do well without surgery. It is considered when pain stays severe or ducts remain blocked."
+        }
       ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "Most people need two to three months to regain their energy. Small, frequent meals are easier to manage than three large ones. Many people need pancreatic enzyme capsules with food to digest properly, and some develop diabetes, which your doctor will check for."
-       }
-      ]
-     },
-     {
-      "type": "paragraph",
-      "content": [
-       {
-        "type": "text",
-        "text": "If the surgery was for cancer, your oncologist may recommend chemotherapy afterwards. Regular follow-up visits are an important part of recovery."
-       }
-      ]
-     }
-    ]
-   },
-   "warning": {
-    "title": "Call your surgical team or go to hospital if you notice",
-    "items": [
-     "Fever or shivering",
-     "Increasing pain in the tummy, or a swollen tummy",
-     "Repeated vomiting or being unable to keep fluids down",
-     "Yellow skin or eyes",
-     "Redness, pus or fluid leaking from the wound"
-    ]
-   },
-   "topics": [
-    "Pancreatic cancer",
-    "Whipple surgery",
-    "Recovery",
-    "Diet",
-    "Enzymes"
-   ]
-  }
- },
- {
-  "kind": "conditions",
-  "title": "Chronic pancreatitis",
-  "slug": "chronic-pancreatitis",
-  "status": "draft",
-  "seo": {
-   "title": "Chronic pancreatitis: symptoms, causes and treatment | Pancreas Foundation India",
-   "description": "Symptoms, causes, diagnosis and treatment of chronic pancreatitis, explained simply.",
-   "keywords": "chronic pancreatitis, chronic pancreatitis treatment, pancreatitis symptoms"
+    }
   },
-  "data": {
-   "group": "pancreatitis",
-   "order": 2,
-   "summary": "Long-term inflammation that slowly damages the pancreas, causing pain, weight loss and digestive problems.",
-   "cardImage": {
-    "src": "/images/condition-pancreatitis.png",
-    "alt": "Illustration of an inflamed pancreas"
-   },
-   "tags": [
-    "Common",
-    "Long-term"
-   ],
-   "subtitle": "Symptoms, causes, diagnosis and treatment",
-   "intro": "Chronic pancreatitis is long-term inflammation that slowly damages the pancreas. With early diagnosis and the right treatment, pain, digestion and blood sugar can all be managed well.",
-   "reviewerName": "Dr. ABC",
-   "reviewerTitle": "Surgical gastroenterologist",
-   "reviewedOn": "2026-12-01",
-   "overview": {
-    "text": "The pancreas sits behind the stomach. It makes enzymes that digest food and insulin that controls blood sugar. In chronic pancreatitis, inflammation keeps returning or never settles, and slowly scars the pancreas.\n\nAs scarring grows, the pancreas makes fewer enzymes and less insulin. This leads to ongoing pain, weight loss, oily stools and diabetes. Unlike acute pancreatitis, which comes on suddenly and often heals, the damage in chronic pancreatitis is permanent, but very treatable.",
-    "image": {
-     "src": "/images/hero-pancreas.png",
-     "alt": "The pancreas, bile duct and small bowel"
+  {
+    "kind": "procedures",
+    "title": "Whipple procedure",
+    "slug": "whipple-procedure",
+    "status": "draft",
+    "seo": {
+      "title": "Whipple procedure | Pancreas Foundation India",
+      "description": "What the Whipple procedure is, who needs it, how to prepare, the risks and benefits, and what recovery and diet look like.",
+      "keywords": "whipple procedure, pancreaticoduodenectomy, pancreas surgery"
+    },
+    "data": {
+      "group": "surgery",
+      "order": 10,
+      "summary": "The main operation for tumours in the head of the pancreas.",
+      "cardImage": {
+        "src": "/images/robotic-surgery.jpg",
+        "alt": "Surgeon at a robotic surgery console"
+      },
+      "eyebrow": "Major pancreas surgery",
+      "subtitle": "Also called pancreaticoduodenectomy",
+      "intro": "The main operation for tumours in the head of the pancreas. It removes the diseased part and rebuilds the digestive system so you can eat and digest food again.",
+      "cover": {
+        "src": "/images/robotic-surgery.jpg",
+        "alt": "Surgeons performing a Whipple procedure"
+      },
+      "guideUrl": "",
+      "overview": {
+        "heading": "What is a Whipple procedure?",
+        "text": "The head of the pancreas sits in a tight space next to the small bowel and the bile duct. To remove a tumour safely, the surgeon takes out these neighbouring parts as well, then reconnects the pancreas, bile duct and stomach to the small bowel.\n\nIt is one of the most complex operations in surgery. Results are best in centres that perform it often, with an experienced team.\n\nWhipple surgery is the most common operation for pancreatic cancer, and is also used for ampullary cancer, distal bile duct cancer, duodenal tumours and some pancreatic cysts such as IPMN. For many patients it offers the only chance of a cure.",
+        "image": {
+          "src": "/images/laparoscopy.png",
+          "alt": "Keyhole and robotic pancreas surgery"
+        },
+        "caption": "Robotic Whipple surgery",
+        "typesHeading": "Types of Whipple procedure",
+        "types": [
+          {
+            "title": "Classic Whipple",
+            "text": "Removes the head of the pancreas, duodenum, gallbladder, bile duct end and the lower part of the stomach."
+          },
+          {
+            "title": "Pylorus-preserving Whipple",
+            "text": "Keeps the whole stomach and its outlet valve (pylorus), which may help digestion afterwards. Used when safe to do so."
+          },
+          {
+            "title": "Laparoscopic and robotic Whipple",
+            "text": "The same operation through small cuts. Offered to selected patients at specialist centres."
+          }
+        ]
+      },
+      "whoNeeds": {
+        "intro": "Your surgeon decides after scans, blood tests and a full fitness check. It is most often advised for:",
+        "conditions": [
+          "chronic-pancreatitis"
+        ],
+        "items": [
+          {
+            "title": "Pancreatic cancer",
+            "text": "Tumours in the head of the pancreas"
+          },
+          {
+            "title": "Ampullary and bile duct tumours",
+            "text": "Growths where the bile duct meets the bowel"
+          },
+          {
+            "title": "Cysts and IPMN",
+            "text": "Cysts with a risk of turning into cancer"
+          }
+        ]
+      },
+      "symptoms": {
+        "intro": "Tumours in the head of the pancreas often block the bile duct early. These signs need prompt attention from a specialist.",
+        "items": [
+          "Yellow eyes or skin (jaundice)",
+          "Itching all over the body",
+          "Dark urine and pale stools",
+          "Weight loss without trying",
+          "Upper belly or back pain",
+          "New diabetes after age 50"
+        ]
+      },
+      "tests": {
+        "intro": "These tests confirm the diagnosis and show whether a Whipple procedure is possible and safe for you.",
+        "items": [
+          {
+            "title": "CT scan (pancreas protocol)",
+            "text": "Shows the tumour, its size and whether it touches major blood vessels."
+          },
+          {
+            "title": "MRI and MRCP",
+            "text": "Gives a detailed view of the pancreatic and bile ducts."
+          },
+          {
+            "title": "Endoscopic ultrasound (EUS) and biopsy",
+            "text": "A close-up scan with a tissue sample to confirm the diagnosis."
+          },
+          {
+            "title": "CA 19-9 blood test",
+            "text": "A tumour marker that helps with diagnosis and follow-up."
+          },
+          {
+            "title": "Fitness tests",
+            "text": "Heart, lung, kidney and nutrition checks to plan safe surgery."
+          }
+        ]
+      },
+      "steps": {
+        "items": [
+          {
+            "title": "Anaesthesia",
+            "text": "You are fully asleep, with a pain-relief line placed for after surgery."
+          },
+          {
+            "title": "Access",
+            "text": "Through one cut in the upper belly, or several small cuts for robotic surgery."
+          },
+          {
+            "title": "Removal",
+            "text": "The head of the pancreas and nearby parts are carefully removed."
+          },
+          {
+            "title": "Reconstruction",
+            "text": "The pancreas, bile duct and stomach are joined to the small bowel."
+          },
+          {
+            "title": "Checks and closing",
+            "text": "Drains are placed and the tissue is sent for testing."
+          }
+        ]
+      },
+      "preparation": {
+        "heading": "How to prepare for a Whipple procedure",
+        "intro": "Getting fitter before surgery, often called prehabilitation, can lower the risk of complications and speed up recovery.",
+        "before": [
+          "Stop smoking at least 4 weeks before surgery",
+          "Walk daily and do breathing exercises to build strength",
+          "Eat a high-protein diet; your dietitian may add supplements",
+          "Control blood sugar if you have diabetes",
+          "Review your medicines, especially blood thinners, with the team"
+        ],
+        "bring": [
+          "All reports, scans and your medicine list",
+          "Loose, comfortable clothes and slip-on footwear",
+          "A family member to stay with you and help after discharge",
+          "Questions written down for your surgeon"
+        ]
+      },
+      "compare": {
+        "heading": "Open or robotic?",
+        "intro": "Both remove the same parts. Your surgeon recommends the approach that is safest for you.",
+        "firstTitle": "Open surgery",
+        "firstText": "One larger cut in the upper belly. Suitable for almost every patient, including large or complex tumours.",
+        "firstPoints": [
+          "Widest range of cases",
+          "Direct feel of tissues for the surgeon",
+          "Hospital stay around 8 to 10 days"
+        ],
+        "secondTitle": "Robotic surgery",
+        "secondText": "Small cuts, with the surgeon controlling precise robotic arms and a magnified 3D camera from a console.",
+        "secondPoints": [
+          "Smaller scars and less pain",
+          "Often a shorter hospital stay",
+          "Suitable for selected patients"
+        ]
+      },
+      "outcomes": {
+        "intro": "Your surgeon will talk through these with you before you decide. Ask as many questions as you need.",
+        "benefits": [
+          {
+            "title": "Removes the tumour",
+            "text": "Gives the best chance of cure for cancer in the head of the pancreas."
+          },
+          {
+            "title": "Relieves jaundice",
+            "text": "Clears the blocked bile duct, easing yellowing and itching."
+          },
+          {
+            "title": "Accurate staging",
+            "text": "Lymph nodes are tested, so further treatment can be planned precisely."
+          },
+          {
+            "title": "Lasting pain relief",
+            "text": "Helps selected patients with severe chronic pancreatitis."
+          }
+        ],
+        "risks": [
+          {
+            "title": "Pancreatic leak",
+            "text": "Fluid leaks where the pancreas is joined. Usually managed with drains."
+          },
+          {
+            "title": "Slow stomach emptying",
+            "text": "Nausea or fullness for a few weeks, which settles with time."
+          },
+          {
+            "title": "Bleeding or infection",
+            "text": "Watched closely and treated early."
+          },
+          {
+            "title": "Diabetes or poor digestion",
+            "text": "Managed with enzyme capsules and blood sugar care."
+          }
+        ]
+      },
+      "recovery": {
+        "intro": "Everyone heals at their own pace. These are the stages most people go through.",
+        "stages": [
+          {
+            "title": "In hospital",
+            "text": "Close monitoring in a high-care ward, with pain relief and fluids through a drip."
+          },
+          {
+            "title": "Getting moving",
+            "text": "Walking early helps the lungs and bowel. Food starts slowly with soft meals."
+          },
+          {
+            "title": "Going home",
+            "text": "You go home once you are eating, walking and pain is controlled."
+          },
+          {
+            "title": "At home",
+            "text": "Light activity and short walks. Avoid lifting heavy things for a few weeks."
+          },
+          {
+            "title": "Back to routine",
+            "text": "Most people return to normal life, with regular follow-up visits."
+          }
+        ]
+      },
+      "diet": {
+        "heading": "Diet after a Whipple procedure",
+        "intro": "After surgery, the remaining pancreas may not make enough digestive enzymes, and the stomach can take time to empty normally. Eating little and often, and taking pancreatic enzyme capsules with food, helps you regain weight and strength.",
+        "more": [
+          "Small meals 5 to 6 times a day",
+          "Protein at every meal: dal, eggs, paneer, fish, chicken",
+          "Soft, well-cooked vegetables and fruits",
+          "Plenty of fluids between meals"
+        ],
+        "less": [
+          "Large, heavy or very oily meals",
+          "Sweets and sugary drinks if blood sugar is high",
+          "Alcohol",
+          "Lying down straight after eating"
+        ],
+        "tipTitle": "Tip on enzymes",
+        "tips": [
+          "Take enzyme capsules with the first bite of every meal and snack.",
+          "Oily or floating stools usually mean the dose needs adjusting. Tell your doctor or dietitian."
+        ]
+      },
+      "team": {
+        "intro": "Surgery is planned by a team, so every part of your care is covered.",
+        "members": [
+          {
+            "title": "Dr. ABC",
+            "text": "Surgical gastroenterologist\nRobotic and pancreas surgery"
+          },
+          {
+            "title": "Dr. XYZ",
+            "text": "Medical gastroenterologist\nEndoscopy and EUS"
+          },
+          {
+            "title": "Dr. PQR",
+            "text": "Medical oncologist\nPancreatic cancer care"
+          }
+        ]
+      },
+      "terms": {
+        "intro": "A quick guide to common medical terms used around Whipple surgery.",
+        "items": [
+          {
+            "title": "Pancreaticoduodenectomy",
+            "text": "The medical name for the Whipple procedure."
+          },
+          {
+            "title": "Pancreatic fistula",
+            "text": "A leak of pancreatic juice from the join between the pancreas and bowel."
+          },
+          {
+            "title": "Delayed gastric emptying",
+            "text": "When the stomach takes longer than usual to empty after surgery."
+          },
+          {
+            "title": "CA 19-9",
+            "text": "A blood marker used in diagnosing and following pancreatic cancer."
+          },
+          {
+            "title": "Adjuvant chemotherapy",
+            "text": "Chemotherapy given after surgery to lower the chance of cancer returning."
+          },
+          {
+            "title": "Pancreatic enzyme replacement (PERT)",
+            "text": "Capsules that replace the digestive enzymes the pancreas no longer makes."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "title": "Can I live a normal life after a Whipple procedure?",
+          "text": "Yes. Most people return to their usual activities within two to three months. Some need enzyme capsules with meals and a few develop diabetes, both of which can be managed well."
+        },
+        {
+          "title": "How do I know if I am fit for surgery?",
+          "text": "Before surgery you will have scans, blood tests, heart and lung checks and a nutrition review. The team will only advise surgery if the benefits outweigh the risks."
+        },
+        {
+          "title": "Will I need chemotherapy after surgery?",
+          "text": "For pancreatic cancer, chemotherapy after surgery is usually advised to lower the chance of the cancer returning. Your oncologist will plan this with you."
+        },
+        {
+          "title": "What should I eat after going home?",
+          "text": "Small, frequent meals that are high in protein, with enzyme capsules as advised. A dietitian will give you a personal plan before discharge."
+        }
+      ],
+      "related": []
     }
-   },
-   "types": {
-    "intro": "Doctors group chronic pancreatitis by its cause. Knowing your type helps your specialist choose the right treatment, and tells you if family members should be checked.",
-    "items": [
-     {
-      "title": "Alcohol-related chronic pancreatitis",
-      "text": "The most common type in adults. Long-term heavy drinking damages the pancreas slowly. Stopping alcohol completely is the key step."
-     },
-     {
-      "title": "Tropical chronic pancreatitis",
-      "text": "Seen mainly in South India and not linked to alcohol. Often begins in childhood or the teens, with large pancreatic stones and early diabetes."
-     },
-     {
-      "title": "Hereditary chronic pancreatitis",
-      "text": "Caused by gene changes such as PRSS1 or SPINK1. Starts young, and family members may be offered genetic testing."
-     },
-     {
-      "title": "Obstructive chronic pancreatitis",
-      "text": "A stone, scar or tumour blocks the main duct. Relieving the blockage by endoscopy or surgery eases symptoms."
-     },
-     {
-      "title": "Autoimmune chronic pancreatitis",
-      "text": "The immune system attacks the pancreas. It can look like a tumour on scans, but responds well to steroid medicines."
-     },
-     {
-      "title": "Idiopathic chronic pancreatitis",
-      "text": "No clear cause is found even after tests. It is common, and it is treated in the same way as the other types."
-     }
-    ]
-   },
-   "causes": {
-    "intro": "Chronic pancreatitis usually develops from a mix of lifestyle, genes and medical conditions. In some people no cause is found, which is called idiopathic pancreatitis.",
-    "common": [
-     "Long-term heavy alcohol use",
-     "Smoking and chewing tobacco",
-     "Gene changes that run in families",
-     "A blocked duct from stones or scarring",
-     "Repeated attacks of acute pancreatitis"
-    ],
-    "risk": [
-     "Family history of pancreatitis",
-     "Living in South India (tropical type)",
-     "High triglyceride or calcium levels",
-     "Autoimmune conditions",
-     "Poor nutrition in early life",
-     "Cystic fibrosis gene changes"
-    ]
-   },
-   "symptoms": {
-    "intro": "Early symptoms are often mistaken for acidity or gas. Over time they become more frequent and begin to affect digestion and blood sugar.",
-    "early": [
-     "Upper belly pain that comes and goes",
-     "Pain spreading to the back",
-     "Pain that worsens after meals",
-     "Nausea and feeling full quickly"
-    ],
-    "later": [
-     "Constant or severe belly pain",
-     "Pale, oily, foul-smelling stools",
-     "Weight loss without trying",
-     "Diabetes or high blood sugar",
-     "Yellow eyes or skin (jaundice)"
-    ],
-    "urgent": "Severe pain that won't settle, repeated vomiting, fever, or vomiting blood needs emergency care. Call 112 or go to the nearest hospital."
-   },
-   "diagnosis": {
-    "intro": "No single test is enough. Specialists combine these steps to confirm chronic pancreatitis and find its cause.",
-    "steps": [
-     {
-      "title": "History and examination",
-      "text": "Symptoms, habits, family history and a check of the belly."
-     },
-     {
-      "title": "Blood tests",
-      "text": "Blood sugar, HbA1c, liver tests, calcium and triglycerides."
-     },
-     {
-      "title": "Stool elastase",
-      "text": "Shows whether the pancreas makes enough enzymes."
-     },
-     {
-      "title": "CT scan",
-      "text": "Shows stones, calcium deposits and swelling."
-     },
-     {
-      "title": "MRCP",
-      "text": "A detailed MRI view of the pancreatic and bile ducts."
-     },
-     {
-      "title": "Endoscopic ultrasound",
-      "text": "Picks up early changes from close up."
-     }
-    ]
-   },
-   "treatment": {
-    "intro": "The damage in chronic pancreatitis cannot be reversed, but the right treatment controls pain, replaces what the pancreas can no longer make and stops things getting worse. Doctors follow a step-up approach, moving to the next step only when needed.",
-    "steps": [
-     {
-      "title": "Lifestyle and diet",
-      "text": "No alcohol, no smoking, small low-fat meals. Everyone starts here."
-     },
-     {
-      "title": "Medicines",
-      "text": "Pain relief, enzyme capsules, vitamins and diabetes care."
-     },
-     {
-      "title": "Endoscopy",
-      "text": "When stones or a narrowed duct block the flow of juices."
-     },
-     {
-      "title": "Surgery",
-      "text": "When pain persists, or other treatments have not worked."
-     }
-    ],
-    "goals": [
-     "Control pain so you can eat, sleep and work",
-     "Help your body digest food and absorb nutrients",
-     "Keep blood sugar in a safe range",
-     "Slow further damage and catch problems early"
-    ]
-   },
-   "medicines": {
-    "intro": "The first line of care for almost everyone. Most people with chronic pancreatitis stay on some of these for life, and many never need a procedure.",
-    "items": [
-     {
-      "title": "Pain relief",
-      "text": "Started with simple painkillers and stepped up slowly. Strong opioids are used carefully and for short periods."
-     },
-     {
-      "title": "Enzyme capsules (PERT)",
-      "text": "Taken with the first bite of every meal and snack. They help digest fat, stop oily stools and help weight gain."
-     },
-     {
-      "title": "Diabetes care",
-      "text": "Type 3c diabetes needs regular sugar checks. Many people need insulin, adjusted to meals and enzymes."
-     },
-     {
-      "title": "Vitamins and bone health",
-      "text": "Vitamins A, D, E and K, calcium, and a bone scan every few years to prevent osteoporosis."
-     },
-     {
-      "title": "Antioxidants",
-      "text": "Selenium, vitamin C, vitamin E and methionine may ease pain in some patients."
-     },
-     {
-      "title": "Dietitian support",
-      "text": "A personal meal plan with enough protein and calories to regain weight and strength."
-     }
-    ],
-    "image": {
-     "src": "/images/condition-diabetes.png",
-     "alt": "Diabetes care in chronic pancreatitis"
-    },
-    "expect": "most people feel better within a few weeks of the right enzyme dose and a clear pain plan."
-   },
-   "endoscopy": {
-    "intro": "When stones or a narrowed duct block the flow of pancreatic juice, a specialist can often clear it from the inside, without surgery. This usually brings good pain relief.",
-    "items": [
-     {
-      "title": "ERCP and stone removal",
-      "text": "Clears stones from the pancreatic duct so juices can drain and pain eases."
-     },
-     {
-      "title": "Pancreatic duct stenting",
-      "text": "A small tube holds a narrowed duct open. It is usually changed every few months."
-     },
-     {
-      "title": "ESWL",
-      "text": "Shock waves from outside the body break large stones so ERCP can remove them."
-     },
-     {
-      "title": "Pseudocyst drainage",
-      "text": "Endoscopic ultrasound guides a stent that drains fluid into the stomach."
-     },
-     {
-      "title": "Celiac plexus block",
-      "text": "An injection near the nerves that carry pain signals, for severe pain."
-     },
-     {
-      "title": "Bile duct stenting",
-      "text": "Relieves jaundice when swelling squeezes the bile duct."
-     }
-    ]
-   },
-   "surgery": {
-    "intro": "Surgery is not a last resort. In the right patient, done at the right time, it can give lasting pain relief and protect the pancreas that is left.",
-    "advisedFor": [
-     "Pain that does not settle with medicines or endoscopy",
-     "A blockage endoscopy cannot clear",
-     "A swollen pancreatic head pressing on nearby ducts",
-     "When cancer cannot be ruled out"
-    ],
-    "items": [
-     {
-      "title": "Frey procedure",
-      "text": "Opens the duct and cores out the swollen head. The most common surgery for this condition."
-     },
-     {
-      "title": "Puestow procedure",
-      "text": "Joins a widened duct to a loop of bowel so juices drain freely."
-     },
-     {
-      "title": "Distal pancreatectomy",
-      "text": "Removes the diseased body or tail, often by keyhole surgery."
-     },
-     {
-      "title": "Whipple procedure",
-      "text": "For disease mainly in the head, or when cancer is a concern."
-     },
-     {
-      "title": "Total pancreatectomy with islet transplant",
-      "text": "For selected severe cases, saving insulin cells where possible."
-     },
-     {
-      "title": "Robotic and laparoscopic surgery",
-      "text": "Smaller cuts, less pain and a faster return home, where suitable."
-     }
-    ],
-    "image": {
-     "src": "/images/robotic-surgery.jpg",
-     "alt": "Robotic surgery for chronic pancreatitis"
-    }
-   },
-   "complications": {
-    "intro": "Without treatment, chronic pancreatitis can affect digestion, blood sugar and everyday life. Regular follow-up helps your specialist catch these early.",
-    "items": [
-     {
-      "title": "Type 3c diabetes",
-      "text": "Damage to insulin-making cells raises blood sugar. Needs regular checks and often insulin."
-     },
-     {
-      "title": "Malnutrition and weight loss",
-      "text": "Poor digestion means the body cannot absorb enough food and vitamins."
-     },
-     {
-      "title": "Weak bones",
-      "text": "Low vitamin D and calcium can lead to osteoporosis and fractures."
-     },
-     {
-      "title": "Pseudocysts",
-      "text": "Fluid collections that can cause pain or pressure, and may need drainage."
-     },
-     {
-      "title": "Bile duct narrowing",
-      "text": "Swelling can squeeze the bile duct and cause jaundice."
-     },
-     {
-      "title": "Pancreatic cancer",
-      "text": "The risk is higher than average, so regular follow-up scans are important."
-     }
-    ]
-   },
-   "diet": {
-    "intro": "Food is part of treatment. A dietitian can help you eat enough to keep your weight up while keeping pain and digestion under control.",
-    "good": [
-     "Dal, eggs, paneer, fish and lean chicken for protein",
-     "Rice, roti, idli and well-cooked vegetables",
-     "Fruits and plenty of water through the day",
-     "Oil in moderation, cooked at home"
-    ],
-    "avoid": [
-     "Alcohol in any form",
-     "Deep-fried snacks and heavy curries",
-     "Large meals late at night",
-     "Skipping meals or enzyme doses"
-    ],
-    "habits": [
-     {
-      "title": "Stop alcohol completely",
-      "text": "Even small amounts can trigger pain and further damage."
-     },
-     {
-      "title": "Quit smoking and tobacco",
-      "text": "It speeds up damage and raises cancer risk."
-     },
-     {
-      "title": "Eat small, balanced meals",
-      "text": "Five to six small meals a day, with moderate fat."
-     },
-     {
-      "title": "Take enzymes with food",
-      "text": "With the first bite of every meal and snack."
-     },
-     {
-      "title": "Check blood sugar",
-      "text": "Regular tests catch diabetes early."
-     },
-     {
-      "title": "Keep follow-up visits",
-      "text": "Scans and tests spot problems early."
-     }
-    ],
-    "image": {
-     "src": "/images/diet.jpg",
-     "alt": "Healthy Indian food for chronic pancreatitis"
-    }
-   },
-   "seeDoctor": [
-    "Belly pain that keeps coming back",
-    "Pain spreading to the back",
-    "Oily or pale stools",
-    "Weight loss without trying",
-    "New or hard-to-control diabetes",
-    "Yellow eyes or skin",
-    "A family history of pancreatitis"
-   ],
-   "faqs": [
-    {
-     "title": "Can chronic pancreatitis be cured?",
-     "text": "The damage cannot be reversed, but treatment can control pain, improve digestion and manage diabetes so you can live a full life."
-    },
-    {
-     "title": "What is the best treatment for chronic pancreatitis?",
-     "text": "It depends on the type and stage. Most people need medicines, enzyme capsules and lifestyle changes. Endoscopy or surgery helps when ducts are blocked or pain stays severe."
-    },
-    {
-     "title": "Does chronic pancreatitis lead to cancer?",
-     "text": "The risk is higher than average, so regular check-ups are advised, but most people never develop cancer."
-    },
-    {
-     "title": "What should I eat with chronic pancreatitis?",
-     "text": "Small, frequent meals with good protein and moderate fat, taken with enzyme capsules. Avoid alcohol and deep-fried food."
-    },
-    {
-     "title": "Is surgery always needed?",
-     "text": "No. Many people do well without surgery. It is considered when pain stays severe or ducts remain blocked."
-    }
-   ]
   }
- }
 ]

@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { contentSchemas, slugify } from "./content";
+import { contentSchemas, slugify, type ContentKind } from "./content";
 
 const base = { title: "A title", slug: "a-title", status: "draft" as const };
 const doc = (node: object) => ({ type: "doc", content: [node] });
@@ -28,7 +28,7 @@ describe("content schemas", () => {
   it("ships sample content that can be published as it is", () => {
     const samples = JSON.parse(readFileSync(new URL("../../../scripts/sample-content.json", import.meta.url), "utf8"));
     for (const { kind, ...item } of samples) {
-      const result = contentSchemas[kind as "blogs" | "conditions"].safeParse({ ...item, status: "published" });
+      const result = contentSchemas[kind as ContentKind].safeParse({ ...item, status: "published" });
       expect(result.error?.issues ?? []).toEqual([]);
     }
   });
