@@ -69,3 +69,4 @@ export const newPasswordSchema = z.object({
 export const createAdminSchema = z.object({ email: emailSchema });
 
 export const adminActionSchema = z.object({ action: z.enum(["disable", "enable", "reset-password"]) });
+export * from "./content";

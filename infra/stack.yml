@@ -30,6 +30,40 @@ Resources:
           Projection: { ProjectionType: ALL }
       PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
 
+  # Blog posts and condition pages: partition key is the kind, sort key the URL.
+  ContentTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      TableName: !Sub pancreas-content-${Stage}
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: type, AttributeType: S }
+        - { AttributeName: slug, AttributeType: S }
+      KeySchema:
+        - { AttributeName: type, KeyType: HASH }
+        - { AttributeName: slug, KeyType: RANGE }
+      PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
+
+  # Uploaded images. Private: the website serves them itself.
+  MediaBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketName: !Sub pancreas-media-${Stage}-${AWS::AccountId}
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules: [{ ObjectOwnership: BucketOwnerEnforced }]
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: { SSEAlgorithm: AES256 }
+
   AdminPool:
     Type: AWS::Cognito::UserPool
     DeletionPolicy: Retain
@@ -99,6 +133,12 @@ Resources:
                 Action: [dynamodb:Query]
                 Resource: !Sub ${SubmissionsTable.Arn}/index/type-createdAt
               - Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:DeleteItem, dynamodb:Query]
+                Resource: !GetAtt ContentTable.Arn
+              - Effect: Allow
+                Action: [s3:GetObject, s3:PutObject]
+                Resource: !Sub ${MediaBucket.Arn}/media/*
+              - Effect: Allow
                 Action:
                   - cognito-idp:AdminInitiateAuth
                   - cognito-idp:AdminRespondToAuthChallenge
@@ -115,6 +155,10 @@ Resources:
                 Resource: !GetAtt AdminPool.Arn
 
 Outputs:
+  ContentTableName:
+    Value: !Ref ContentTable
+  MediaBucketName:
+    Value: !Ref MediaBucket
   SubmissionsTableName:
     Value: !Ref SubmissionsTable
   UserPoolId:

@@ -19,6 +19,11 @@ const PATHS = {
   copy: "M9 9h11v11H9z M5 15H4V4h11v1",
   plus: "M12 5v14 M5 12h14",
   trend: "M3 17l6-6 4 4 8-8 M15 7h6v6",
+  article: "M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8 M8 16h8",
+  heart: "M12 20S4 15 4 9a4 4 0 0 1 8-1.500A4 4 0 0 1 20 9c0 6-8 11-8 11z",
+  image: "M4 5h16v14H4z M4 16l5-5 4 4 3-3 4 4 M9 8.500a1 1 0 1 0 0 2 1 1 0 0 0 0-2z",
+  up: "M6 15l6-6 6 6",
+  down: "M6 9l6 6 6-6",
 } as const;
 
 export type IconName = keyof typeof PATHS;

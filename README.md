@@ -50,6 +50,8 @@ aws cloudformation deploy --region ap-south-1 --stack-name pancreas-prod --templ
 | --- | --- |
 | `AMPLIFY_MONOREPO_APP_ROOT` | `apps/web` |
 | `SUBMISSIONS_TABLE` | `pancreas-submissions-prod` |
+| `CONTENT_TABLE` | stack output `ContentTableName` |
+| `MEDIA_BUCKET` | stack output `MediaBucketName` |
 | `APP_AWS_REGION` | `ap-south-1` |
 | `USER_POOL_ID` | stack output `UserPoolId` |
 | `USER_POOL_CLIENT_ID` | stack output `UserPoolClientId` |
@@ -78,3 +80,13 @@ Superadmins add and remove admins in the app; superadmin accounts are managed on
 - Write the privacy, consent and medical disclaimer pages: the forms collect personal data.
 - Optional, and paid: AWS WAF rate limiting. The built-in limit is per server instance only.
 - Set an AWS Budgets alert so unexpected charges are noticed early.
+
+## Blog posts and conditions
+
+Admins manage both under **Blog posts** and **Conditions**. A page is visible to the public only once published. Images are resized in the browser, stored in the private `MediaBucket` and served from `/media/`.
+
+To load the sample article and condition page from the design as drafts:
+
+```bash
+CONTENT_TABLE=<stack output ContentTableName> pnpm seed:content
+```

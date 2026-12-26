@@ -11,7 +11,8 @@
     "start": "pnpm --filter web start",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test",
-    "seed:superadmin": "node scripts/seed-superadmin.mjs"
+    "seed:superadmin": "node scripts/seed-superadmin.mjs",
+    "seed:content": "node scripts/seed-content.mjs"
   },
   "devDependencies": {
     "@aws-sdk/client-cognito-identity-provider": "^3.1197.0"

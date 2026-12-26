@@ -22,7 +22,29 @@ export const PAGE_SEO = {
     description: "Call the helpline, send a message or visit us in Hyderabad. We speak English, Telugu and Hindi.",
     keywords: ["pancreas helpline", "contact pancreas foundation", "pancreatic specialist hyderabad"],
   },
+  blog: {
+    title: "Blog | Pancreas Foundation India",
+    url: "/blog",
+    description: "Simple, doctor-reviewed articles on pancreatic conditions, treatments, diet and everyday life.",
+    keywords: ["pancreas blog", "pancreatitis articles", "pancreatic cancer information", "pancreas diet"],
+  },
+  conditions: {
+    title: "Pancreatic conditions | Pancreas Foundation India",
+    url: "/conditions",
+    description: "Clear, doctor-reviewed information on conditions that affect the pancreas: causes, signs, diagnosis and treatment.",
+    keywords: ["pancreatic conditions", "pancreatitis", "pancreatic cancer", "pancreatic cysts"],
+  },
 } satisfies Record<string, Seo>;
+
+/** SEO for an admin-managed page, falling back to its own words when a field is empty. */
+export function contentSeo(path: string, item: { title: string; slug: string; seo: { title: string; description: string; keywords: string } }, summary: string): Seo {
+  return {
+    title: item.seo.title || `${item.title} | Pancreas Foundation India`,
+    url: `${path}/${item.slug}`,
+    description: item.seo.description || summary.slice(0, 160),
+    keywords: item.seo.keywords.split(",").map((word) => word.trim()).filter(Boolean),
+  };
+}
 
 export function toMetadata({ title, url, description, keywords }: Seo): Metadata {
   return { title, description, keywords, alternates: { canonical: url }, openGraph: { title, description, url, type: "website" } };

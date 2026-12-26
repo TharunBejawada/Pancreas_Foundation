@@ -12,9 +12,11 @@ export default function Sidebar({ email, superadmin }: { email: string; superadm
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
-  // New content sections (blogs, conditions, procedures) are added to this list.
+  // New content sections are added to this list.
   const items: Item[] = [
     { href: "/admin", label: "Dashboard", icon: "home" },
+    { href: "/admin/content/blogs", label: "Blog posts", icon: "article" },
+    { href: "/admin/content/conditions", label: "Conditions", icon: "heart" },
     { href: "/admin/submissions", label: "Submissions", icon: "inbox" },
     ...(superadmin ? [{ href: "/admin/users", label: "Admin users", icon: "users" } as Item] : []),
   ];
@@ -40,7 +42,7 @@ export default function Sidebar({ email, superadmin }: { email: string; superadm
         <nav aria-label="Admin" className="side-nav">
           <span className="side-title">Manage</span>
           {items.map((item) => (
-            <Link key={item.href} href={item.href} aria-current={pathname === item.href ? "page" : undefined} onClick={() => setOpen(false)}>
+            <Link key={item.href} href={item.href} aria-current={pathname === item.href || (item.href !== "/admin" && pathname.startsWith(`${item.href}/`)) ? "page" : undefined} onClick={() => setOpen(false)}>
               <Icon name={item.icon} />
               {item.label}
             </Link>

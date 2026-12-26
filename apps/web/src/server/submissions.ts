@@ -1,20 +1,8 @@
 import "server-only";
 
 import { randomUUID } from "node:crypto";
-import { DynamoDBClient } from "@aws-sdk/client-dynamodb";
-import { DynamoDBDocumentClient, PutCommand, QueryCommand } from "@aws-sdk/lib-dynamodb";
-
-let client: DynamoDBDocumentClient | undefined;
-
-function db() {
-  client ??= DynamoDBDocumentClient.from(
-    new DynamoDBClient({
-      region: process.env.APP_AWS_REGION ?? "ap-south-1",
-      endpoint: process.env.DYNAMODB_ENDPOINT || undefined,
-    }),
-  );
-  return client;
-}
+import { PutCommand, QueryCommand } from "@aws-sdk/lib-dynamodb";
+import { db } from "./db";
 
 export async function saveSubmission(type: "contact" | "newsletter", data: object) {
   const table = process.env.SUBMISSIONS_TABLE;

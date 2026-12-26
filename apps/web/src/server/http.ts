@@ -15,10 +15,10 @@ export function crossSite(request: Request) {
   return site !== null && site !== "same-origin";
 }
 
-export async function readJson<T>(request: Request, schema: ZodType<T>): Promise<{ data: T } | { error: Response }> {
+export async function readJson<T>(request: Request, schema: ZodType<T>, maxBytes = MAX_BYTES): Promise<{ data: T } | { error: Response }> {
   if (!request.headers.get("content-type")?.startsWith("application/json")) return { error: fail("Expected JSON.", 415) };
   const text = await request.text();
-  if (Buffer.byteLength(text) > MAX_BYTES) return { error: fail("That request is too large.", 413) };
+  if (Buffer.byteLength(text) > maxBytes) return { error: fail("That request is too large.", 413) };
   let body: unknown;
   try {
     body = JSON.parse(text);

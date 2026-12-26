@@ -3,6 +3,7 @@ import "@fontsource/poppins/500.css";
 import "@fontsource/poppins/600.css";
 import "@fontsource/poppins/700.css";
 import "./globals.css";
+import "@/components/content/content.css";
 
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
