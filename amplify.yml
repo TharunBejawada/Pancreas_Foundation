@@ -1,0 +1,25 @@
+version: 1
+applications:
+  - appRoot: apps/web
+    frontend:
+      buildPath: /
+      phases:
+        preBuild:
+          commands:
+            - corepack enable
+            - pnpm install --frozen-lockfile
+        build:
+          commands:
+            # Amplify variables exist only at build time; copy the non-secret ones for the server runtime.
+            - env | grep -E '^(SUBMISSIONS_TABLE|APP_AWS_REGION)=' >> apps/web/.env.production || true
+            - pnpm run typecheck
+            - pnpm run test
+            - pnpm run build
+      artifacts:
+        baseDirectory: apps/web/.next
+        files:
+          - "**/*"
+      cache:
+        paths:
+          - node_modules/**/*
+          - apps/web/.next/cache/**/*
